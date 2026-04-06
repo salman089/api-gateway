@@ -25,12 +25,12 @@ A high-performance API management layer built with **Laravel** and **Livewire 4*
 2.  **Install dependencies:**
     composer install
     npm install && npm run build
-3.  **Environment Setup:**
+4.  **Environment Setup:**
     cp .env.example .env
     php artisan key:generate
-4.  **Database Migration:**
+6.  **Database Migration:**
     php artisan migrate
-5.  **Serve the application:**
+7.  **Serve the application:**
     php artisan serve
 
 ## 🧪 Testing the API
